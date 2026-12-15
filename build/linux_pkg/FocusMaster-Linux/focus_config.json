@@ -1,0 +1,34 @@
+{
+  "allowed_sites": [
+    "pw.live",
+    "penpencil.co",
+    "cloudfront.net"
+  ],
+  "allowed_apps": [
+    "chrome.exe",
+    "msedge.exe",
+    "brave.exe",
+    "firefox.exe",
+    "firefox",
+    "firefox-bin",
+    "google-chrome",
+    "chrome",
+    "chromium",
+    "brave",
+    "brave-browser",
+    "msedge",
+    "microsoft-edge",
+    "code",
+    "code.exe",
+    "acrobat.exe",
+    "sumatrapdf.exe",
+    "notepad.exe",
+    "evince",
+    "papers",
+    "okular",
+    "gnome-text-editor",
+    "gedit",
+    "libreoffice",
+    "soffice.bin"
+  ]
+}

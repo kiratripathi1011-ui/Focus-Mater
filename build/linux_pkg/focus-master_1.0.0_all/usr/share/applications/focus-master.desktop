@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Focus Master
+GenericName=Study Lockdown & Focus Tracker
+Comment=Block distracting websites and apps while tracking real study hours
+Exec=/usr/bin/focus-master
+Icon=focus-master
+Terminal=false
+Categories=Education;Utility;
+StartupNotify=true

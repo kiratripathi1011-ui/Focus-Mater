@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec python3 /opt/focus-master/focus_master_client.py "$@"
