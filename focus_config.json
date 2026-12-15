@@ -1,16 +1,33 @@
-{
-  "allowed_sites": [
-    "pw.live"
-  ],
-  "allowed_apps": [
-    "chrome.exe",
-    "msedge.exe",
-    "brave.exe",
-    "firefox.exe",
-    "firefox",
-    "google-chrome",
-    "acrobat.exe",
-    "sumatrapdf.exe",
-    "notepad.exe"
-  ]
-}
+	
+allowed_sites	
+0	"pw.live"
+1	"penpencil.co"
+2	"cloudfront.net"
+allowed_apps	
+0	"chrome.exe"
+1	"msedge.exe"
+2	"brave.exe"
+3	"firefox.exe"
+4	"firefox"
+5	"firefox-bin"
+6	"google-chrome"
+7	"chrome"
+8	"chromium"
+9	"brave"
+10	"brave-browser"
+11	"msedge"
+12	"microsoft-edge"
+13	"code"
+14	"code.exe"
+15	"acrobat.exe"
+16	"sumatrapdf.exe"
+17	"notepad.exe"
+18	"evince"
+19	"papers"
+20	"okular"
+21	"gnome-text-editor"
+22	"gedit"
+23	"libreoffice"
+24	"soffice.bin"
+allowed_apps
+23
